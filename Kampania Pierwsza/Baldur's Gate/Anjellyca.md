@@ -1,0 +1,1 @@
+Tiefling "glucior". Tancerka występująca ze swoim partnerem- Fineaszem Windchaserem. Razem z Fineaszem i nami "bawiła się" na Hellfire Carnaval. 

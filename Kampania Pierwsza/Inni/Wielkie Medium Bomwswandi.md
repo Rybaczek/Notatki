@@ -1,0 +1,1 @@
+Hobgoblin. Medium potrafiące kontaktować się z duszami zmarłych. Z jakiegoś powodu mówi w trzeciej osobie. 

@@ -1,0 +1,1 @@
+Starsza elfka. Szefowa Gildii Złodziei w Alchemarze. Ona i jej złodzieje są podporządkowani Vanessie VaanCleef- przełożonej Gildii Shadow Thieves w Athkatli (Amn). Pomogła ocalałym w Alchemarze, dając im schronienie oraz gildijne zapasy. 

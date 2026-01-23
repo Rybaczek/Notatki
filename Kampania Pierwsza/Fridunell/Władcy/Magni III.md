@@ -1,0 +1,1 @@
+Tarczowy krasnolud, I król i założyciel Fridunell. Ojciec [[Kampania Pierwsza/Fridunell/Władcy/Magni III|Magni III]]. Nosił przydomek "Pobłażliwy". Przyjaciel mosiężnego smoka [[Sarithil]]a. 

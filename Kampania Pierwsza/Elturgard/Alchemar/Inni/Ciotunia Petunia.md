@@ -1,0 +1,1 @@
+Stara alchemiczka. Dała nam listy polecające na bal u Kalegosa w Neverwinter.

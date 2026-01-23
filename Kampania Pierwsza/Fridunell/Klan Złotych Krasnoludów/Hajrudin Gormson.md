@@ -1,0 +1,1 @@
+Przywódca Złotych Krasnoludów.

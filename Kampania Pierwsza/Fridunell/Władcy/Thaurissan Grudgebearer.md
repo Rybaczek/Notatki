@@ -1,0 +1,1 @@
+Przywódca Duergarów i obecny Król Fridunel. 

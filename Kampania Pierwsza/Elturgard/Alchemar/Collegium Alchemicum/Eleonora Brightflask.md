@@ -1,0 +1,1 @@
+Założycielka Collegium Alchemicum. Nie żyje, a jej posąg stoi na placu głównym miasta. 

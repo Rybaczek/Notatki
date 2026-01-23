@@ -1,0 +1,1 @@
+Czerwony tiefling. Ocalały z konwoju Tarcz Helma. Pochodził z niewielkiej mieściny Norton (splądrowanej przez Tarcze Helma).

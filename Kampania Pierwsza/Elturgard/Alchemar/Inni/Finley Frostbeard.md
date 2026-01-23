@@ -1,0 +1,1 @@
+Ork. Właściciel "Kipiącego Kotła". Pieczenie jest dla niego odskocznią i formą terapii po wielu latach w boju.

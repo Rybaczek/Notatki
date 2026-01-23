@@ -1,0 +1,1 @@
+Wybrańczyni Sharr. Wiedziała o Taimie i jej planie wskrzeszenia Terry. 

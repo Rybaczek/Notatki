@@ -1,0 +1,1 @@
+Wspólpracownik [[Moira]]. 

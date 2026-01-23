@@ -1,0 +1,1 @@
+Głowa Kościoła Sylvana. Widział o Taimie i jej planie wskrzeszenia Terry.

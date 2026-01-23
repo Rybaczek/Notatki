@@ -1,0 +1,1 @@
+Chciał zemścić się i zniszczyć Collegium Alchemicum, ponieważ został wydalony z uczelni za niestosowanie się oraz aktywne ignorowanie przepisów bezpieczeństwa. Nie żyje. 
