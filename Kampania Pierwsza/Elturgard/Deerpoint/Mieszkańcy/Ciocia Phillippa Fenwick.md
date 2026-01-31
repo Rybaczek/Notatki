@@ -1,0 +1,1 @@
+Starsza, ludzka kobieta. Aktualnie opiekuje się [[Kampania Pierwsza/Elturgard/Meadhaven/Alva i Burek|Alva i Burek]]. 

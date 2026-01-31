@@ -1,0 +1,1 @@
+[[Ilmater]], [[Helm]], [[Selûne]], [[Torm]], [[Tyr]], [[Lathander]]

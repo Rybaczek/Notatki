@@ -1,0 +1,1 @@
+Bóg i strażnik zmarłych. 

@@ -1,0 +1,1 @@
+Starszy człowiek, Mówca kleryków Żałobników Helma. 

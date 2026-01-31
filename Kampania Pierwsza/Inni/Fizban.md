@@ -1,0 +1,1 @@
+Dziadek z żółtym kanarkiem. Prawił morale Kaidzie w Alchemarze. 

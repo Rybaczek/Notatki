@@ -1,0 +1,3 @@
+Czerwona kobieta tiefling. Z wyglądu jest trochę starsza. Swoje duże rogi ma przyozdobione liczną biżuterią. Złodziejka. Pracuje dla *Hellcenaries*, gdzie to zresztą nas osobiście poleciła. Powodu nie znamy. 
+
+Spotkałyśmy ją raz w Boareskyr Bridge. Zwabiła nas notatką zapisaną w infernalu: "Dzisiaj po zmroku, tam skąd się biorą dzieci". Chciała od Amaris pomocy w kradzieży klejnotów z oczodołów posągu [[Bhaal]]a. Odmówiła. 

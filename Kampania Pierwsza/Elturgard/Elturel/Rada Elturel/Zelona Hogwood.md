@@ -1,0 +1,1 @@
+Kobieta halfling. Przedstawicielka bogini [[Chauntea]] i przywódczyni oddanych jej zakonów. Jest odpowiedzialna za finanse i handel Elturgardu. 

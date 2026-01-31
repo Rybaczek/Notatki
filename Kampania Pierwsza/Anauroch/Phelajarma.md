@@ -1,0 +1,1 @@
+Święte miejsce i siedziba [[Talona]]. 

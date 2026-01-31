@@ -1,0 +1,1 @@
+Dowódca Zakonu Żarzących Rękojeści Helma w Elturel. Wieloletni przyjaciel i dowódca [[Kampania Pierwsza/Elturgard/Elturel/Zakon Żarzących Rękojeści Helma/Gareth Ironclad|Gareth Ironclad]]. 

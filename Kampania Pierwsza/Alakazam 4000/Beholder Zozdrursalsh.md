@@ -1,0 +1,1 @@
+Albo po prostu Zor. Były partner [[Kampania Pierwsza/Elturgard/Elturel/Inni/Zirkis|Zirkis]]. 

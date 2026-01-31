@@ -1,1 +1,1 @@
-Onyksowy dragonborn Sarolior. Majordomus Kryształowego Pałacu. 
+Onyksowy dragonborn [[Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Sarolior|Sarolior]]. Majordomus Kryształowego Pałacu. 

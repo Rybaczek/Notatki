@@ -1,0 +1,1 @@
+Zwany też Wielkim Rogatym Szczurem. Demon, którego pokonaliśmy w Alchemarze. 

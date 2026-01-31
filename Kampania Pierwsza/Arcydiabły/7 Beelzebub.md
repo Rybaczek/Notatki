@@ -1,0 +1,1 @@
+Arcydiabeł Maladomini. Reprezentuje grzech- envy. 

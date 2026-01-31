@@ -1,0 +1,1 @@
+Anauroch to magiczna, rozległa pustynia, na której porozrzucane są szczątki Królestwa Netherilu i ich latające miasta, które spadły na ziemię. Upadek Królestwa spowodował mag [[Karsus]], który próbował wyrwać boską esencję ówczesnej bogini magii Mystryl (trzecia reinkarnacja [[Mystra]]). 

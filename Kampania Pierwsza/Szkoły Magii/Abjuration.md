@@ -1,0 +1,1 @@
+Magical spells and effects within the school of abjuration are primarily designed for protection and shielding.

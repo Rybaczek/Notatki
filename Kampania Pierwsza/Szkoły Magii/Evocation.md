@@ -1,0 +1,1 @@
+Casters within the school of evocation unleash a raw magical energy upon their enemies. Whether it be flames, ice, or pure arcane energy: evocation spellcasters are here to deal damage. 

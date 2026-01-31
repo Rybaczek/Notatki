@@ -1,1 +1,3 @@
-Tarczowy krasnolud, I król i założyciel Fridunell. Ojciec [[Kampania Pierwsza/Fridunell/Władcy/Magni III|Magni III]]. Nosił przydomek "Pobłażliwy". Przyjaciel mosiężnego smoka [[Sarithil]]a. 
+Tarczowy krasnolud, I król i założyciel Fridunell. Ojciec [[Kampania Pierwsza/Fridunell/Władcy/Magni IV|Magni IV]]. Nosił przydomek "Pobłażliwy". Przyjaciel mosiężnego smoka [[Sarithil]]a. 
+
+Wraz z Sarithilem pragnął zjednoczyć trzy zwaśnione klany krasnoludów- Złotych, Tarczowych i Duergarów. Razem wydrążyli miasto w górze, zwane Fridunell. Tym trzem klanom natomiast zlecił wykucie miecza- Echa Przodków. Miecz ten miał służyć jako symbol zjednoczenia i wspólnego celu. Przekazał Echo swojemu synowi, który miał kontynuować jego dziedzictwo i wybudować kolejny dom dla krasnoludów- Friduran. Plan syna niestety się nie udał, a Magni III z rozpaczy zamknął się w sali tronowej, gdzie oczekiwał jego powrotu. Niestety nigdy już nie ujrzał syna, a sam zmarł w sali pogrążony w żałobie. 

@@ -1,0 +1,1 @@
+Dowódca Żelaznego Legionu. Zwany także "Żelaznym Aniołem Elturgardu". 

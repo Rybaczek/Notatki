@@ -1,0 +1,1 @@
+Żółty imp, księgowy *Hellcenaries*. Zdecydowanie najbardziej zapracowany pracownik. 

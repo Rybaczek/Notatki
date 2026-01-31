@@ -1,2 +1,2 @@
-Mistrzyni kuźni. Jej klan obcował z Fire Gigantami, przez co ma rude włosy; niespotykane dla duergarów. Jest niebezpośrednio spokrewniona z [[Rodtrum Banewhip]]. 
+Mistrzyni kuźni. Jej klan obcował z Fire Gigantami, przez co ma rude włosy, niespotykane jak na duergarów. Jest niebezpośrednio spokrewniona z [[Kampania Pierwsza/Akolici Bel'vorana/Rodtrum Banewhip]]. 
 Aktualna domina [[Jozin z Bazin vel Frantiskovitz Litorel]]. 

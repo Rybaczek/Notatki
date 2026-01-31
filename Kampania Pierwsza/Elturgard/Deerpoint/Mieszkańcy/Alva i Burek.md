@@ -1,0 +1,1 @@
+Ludzka, mała dziewczynka i jej piesek. Straciła rodziców. 

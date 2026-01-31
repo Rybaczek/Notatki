@@ -1,0 +1,1 @@
+Niziołek. Jeden z kleryków [[Oghm]]a. Ewidentnie nie słyszał o istnieniu chusteczki do nosa. 

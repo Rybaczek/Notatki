@@ -1,1 +1,1 @@
-Owlinka (aarakocra). Grywała w szachy z Rodtrumem. 
+Owlinka (aarakocra). Grywała w szachy z [[Kampania Pierwsza/Akolici Bel'vorana/Rodtrum Banewhip]]. 

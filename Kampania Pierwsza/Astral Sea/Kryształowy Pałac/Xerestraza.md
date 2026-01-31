@@ -1,1 +1,1 @@
-Topazowa smoczyca; córka Sarolior. 
+Topazowa smoczyca; córka [[Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Sarolior|Sarolior]]. 

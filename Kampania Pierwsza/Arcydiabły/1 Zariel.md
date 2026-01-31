@@ -1,0 +1,1 @@
+Arcydiablica Avernusu. Reprezentuje grzech- wrath.

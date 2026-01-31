@@ -1,0 +1,1 @@
+Manipulating the physical properties of both items and people. This could be something simple – such as turning copper into gold – or could be an advanced spell that turns you into a sheep. 

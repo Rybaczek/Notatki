@@ -1,2 +1,2 @@
-Ludzki Arcykapłan Sylvana. Jego poprzednikiem był Irin Silverleaf, po którym przejął obowiązki w klasztorze i miejsce w radzie Elturel. Zrzekł się jednak tego miejsca pod wpływem manipulacji Taimy. Opiekun Kaidy. 
-Strzegł zapieczętowanego artefaktu w pobliskim gaju. 
+Ludzki Arcykapłan [[Sylvan]]a. Jego poprzednikiem był [[Irin Silverleaf]], po którym przejął obowiązki w klasztorze i miejsce w Radzie Elturel. Zrzekł się jednak tego miejsca pod wpływem manipulacji [[Taima]]. Opiekun Kaidy. 
+Strzegł zapieczętowanego artefaktu w pobliskim gaju ([[Bel'voran]]).

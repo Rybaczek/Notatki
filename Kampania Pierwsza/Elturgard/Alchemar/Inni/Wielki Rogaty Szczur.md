@@ -1,1 +1,1 @@
-Szczurzy demon Skreeth'zhe Rhaak. 
+Szczurzy demon Skreeth'zhe Rhaak. Zabity w Abyssie przez [[Bel'voran]], gdy nam się to nie udało. 

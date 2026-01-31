@@ -1,0 +1,1 @@
+Doppelganger. Syn [[Tyrion Fordring]]. 

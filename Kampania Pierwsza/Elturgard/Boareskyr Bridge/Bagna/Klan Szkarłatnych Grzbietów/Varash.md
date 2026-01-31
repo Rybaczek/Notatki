@@ -1,0 +1,1 @@
+Zastępca [[Ashara]]. Płynnie mówi w Commonie. 

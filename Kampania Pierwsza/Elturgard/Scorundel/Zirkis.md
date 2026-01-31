@@ -1,1 +1,1 @@
-Niziołek. Arcymag szkoły Abjuration; ma też magistra ze szkoły Iluzji. Były partner Frederica II Astalora Partic'a i Beholdera Zora. Był odpowiedzialny za konserwowanie pieczęci w Elturgardzie. 
+[[Kampania Pierwsza/Elturgard/Elturel/Inni/Zirkis|Zirkis]]

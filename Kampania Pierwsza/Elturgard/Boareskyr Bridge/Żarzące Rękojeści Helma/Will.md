@@ -1,0 +1,1 @@
+Ludzki paladyn Helma. Jeden z ochotników, którzy wyruszyli na ekspedycję na bagna. Wyciągnęliśmy go z kokonu pająka. Przeżył. 

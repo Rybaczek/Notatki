@@ -1,0 +1,1 @@
+Zakon najemników z Baldur's Gate. Symbol: na czerwonym tle, kruk z profilu, a za nim rozkwitające drzewo. 

@@ -1,0 +1,1 @@
+Hoard Golem, strzegący skarbca [[Arcymag Frederic II Astalor Partic]]. 

@@ -1,0 +1,1 @@
+Władca całego Piekła. Arcydiabeł Nessusu. 

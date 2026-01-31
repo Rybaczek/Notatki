@@ -1,0 +1,1 @@
+Chciwy i chamski, gruby, rudy tressym [[Arcymag Frederic II Astalor Partic]], strzegący jego biblioteki. 

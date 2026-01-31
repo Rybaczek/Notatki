@@ -1,0 +1,1 @@
+Przedstawiciel boga [[Tyr]]a i przywódca oddanych mu zakonów. Sędzia Elturgardu. Ojciec [[Grand Inkwizytor]]a. 

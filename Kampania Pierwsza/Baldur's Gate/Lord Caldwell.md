@@ -1,1 +1,1 @@
-Znany pod pseudonimem "Darius Joy". Domniemany wuj "Sheo Joy". Zlecił Sheo znalezienie i wykradnięcie poufnych dokumentów z Alchemaru. Nie przepada za Elturgardem. 
+Znany pod pseudonimem "Darius Joy". Domniemany wuj "[[Kampania Pierwsza/Baldur's Gate/Sheo Joy|Sheo Joy]]". Zlecił Sheo znalezienie i wykradnięcie poufnych dokumentów z Alchemaru. Nie przepada za Elturgardem. 

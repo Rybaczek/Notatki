@@ -1,0 +1,1 @@
+Od setek lat próbowali naprawić "katastrofę ekologiczną" (spaczona, zanieczyszczona rzeka Boareskyr Bridge) i ostatecznie osiedlili się w tym miejscu, zakładając Kaplicy Lathandera, by być bliżej źródła spaczenia.  

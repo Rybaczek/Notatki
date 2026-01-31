@@ -1,0 +1,1 @@
+Tarczowy krasnolud. Kowal. 

@@ -1,0 +1,1 @@
+Przełożona [[Vex]], [[Zeri]], [[Sirus]]a i [[Fluffy]]'ego. 

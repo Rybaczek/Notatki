@@ -1,0 +1,1 @@
+Arcydiabeł Dis. Reprezentuje grzech- gluttony. 

@@ -1,0 +1,1 @@
+Kapitan jednego z oddziałów paladynów Zakonu Tarcz Helma. Zabity z rąk Kaidy w Klasztorze Tarcz Helma, z którego odbijałyśmy [[Arcykapłan Viltor]]. 

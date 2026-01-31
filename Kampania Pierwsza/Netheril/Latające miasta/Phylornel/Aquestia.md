@@ -1,0 +1,1 @@
+Mieszkanka Phylornel. Była świadkiem upadku Królestwa Netherilu i latających miast. Została zabita przez [[Khalax Trwający]], po długich, bolesnych torturach. 

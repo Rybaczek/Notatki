@@ -1,0 +1,1 @@
+[[Kampania Pierwsza/Elturgard/Deerpoint/Mieszkańcy/Ciocia Phillippa Fenwick|Ciocia Phillippa Fenwick]]

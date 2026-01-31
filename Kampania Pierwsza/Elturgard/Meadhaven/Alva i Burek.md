@@ -1,0 +1,1 @@
+[[Kampania Pierwsza/Elturgard/Deerpoint/Mieszkańcy/Alva i Burek|Alva i Burek]]

@@ -1,0 +1,1 @@
+The School of Conjuration deals with creating objects and creatures, or making them disappear.

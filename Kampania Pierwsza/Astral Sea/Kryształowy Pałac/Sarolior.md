@@ -1,1 +1,3 @@
-Onyksowa Matka Kryształowych Smoków. Jej rodzeństwem są [[Bahamut]] i [[Tiamat]]; zrodzona ze skrystalizowanej duszy prasmoka [[Asgoroth]]a. Zgodziła się nie ingerować w sprawy Material Plane'u- w przeciwnym razie jej rodzeństwo nie dałoby jej spokoju i szybko usunęłoby "przeszkodę". Przebywa w swoim Kryształowym Pałacu w Astral Sea wraz ze swoimi dziećmi. [[Mystra]]była jej nauczycielką magii. 
+Onyksowa Matka Kryształowych Smoków. Jej rodzeństwem są [[Bahamut]] i [[Kampania Pierwsza/Bogowie/Smoczy Bogowie/Tiamat|Tiamat]]; zrodzona ze skrystalizowanej duszy prasmoka [[Asgoroth]]a. Przebywa w swoim Kryształowym Pałacu w Astral Sea wraz ze swoimi dziećmi. [[Mystra]] była jej nauczycielką magii. 
+
+Zgodziła się nie ingerować w sprawy Material Plane'u- w przeciwnym razie jej rodzeństwo nie dałoby jej spokoju i szybko usunęłoby "przeszkodę". 

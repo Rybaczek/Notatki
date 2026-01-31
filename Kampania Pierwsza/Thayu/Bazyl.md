@@ -1,0 +1,1 @@
+Ożywiony szkielet, jakiś dziwny undead. . Pracownik muzeum. 

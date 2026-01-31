@@ -1,1 +1,1 @@
-Changeling. Został wynajęty przez Zirkisa, by ten doprowadził kogoś powiązanego z Elturgardem do jego Simulacrum. Jest opiekunem dzieciaków w Scorundel. 
+Changeling. Został wynajęty przez [[Kampania Pierwsza/Elturgard/Elturel/Inni/Zirkis|Zirkis]]a, by ten doprowadził kogoś powiązanego z Elturgardem do jego Simulacrum. Jest opiekunem dzieciaków w Scorundel. 

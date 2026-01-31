@@ -1,0 +1,3 @@
+Srebrny dragonborn, którego nestorką była srebrna smoczyca- [[Sindragosa]]. Były partner [[Kampania Pierwsza/Elturgard/Elturel/Zakon Żarzących Rękojeści Helma/Gareth Ironclad|Gareth Ironclad]]. Przed swoją śmiercią pokłócili się (mordowanie tieflingów, często niewinnych) i zerwał z nim. 
+
+Wraz z kilkoma innymi paladynami Helma wszczął bunt, który miał na celu obalenie i zabicie [[Kampania Pierwsza/Elturgard/Elturel/Zakon Tarcz Helma/Lady Seraphina Dawnblade|Lady Seraphina Dawnblade]]. Nie udało im się (po letalnych obrażeniach głowy zadanych młotem, kobieta wstała jak gdyby nigdy nic), a [[Kortan Srebrny]] został zabity swoją własną bronią przez [[Kampania Pierwsza/Elturgard/Elturel/Zakon Tarcz Helma/Lady Seraphina Dawnblade|Lady Seraphina Dawnblade]]. 

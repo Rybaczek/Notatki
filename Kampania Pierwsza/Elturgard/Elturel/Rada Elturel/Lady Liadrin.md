@@ -1,0 +1,1 @@
+Przedstawicielka boga [[Torm]]a i przywódczyni oddanych mu zakonów. 

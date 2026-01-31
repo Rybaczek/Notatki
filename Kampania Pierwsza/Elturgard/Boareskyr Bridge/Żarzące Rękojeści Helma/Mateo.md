@@ -1,0 +1,1 @@
+Ludzki paladyn Helma. Jeden z ochotników, którzy wyruszyli na ekspedycję na bagna. Został zabity przez sługusów [[Khalax Trwający]]. Jego ciało wrzucili do rzeki. 

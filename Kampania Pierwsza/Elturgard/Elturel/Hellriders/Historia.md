@@ -1,0 +1,1 @@
+[[Kampania Pierwsza/Elturgard/Elturel/Wybawcy Świata/Martyr Father Damien]] założył organizację *Hellriders*, by "poświęcenie ludzkich żyć z dnia Wilczej Zamieci nigdy nie poszło na marne". [[Archfey Yggwilv]] ([[Tasha]]) w zamian za ich usługi pozwala im używać swojego Demoniconu. 

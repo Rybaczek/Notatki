@@ -1,0 +1,3 @@
+W Czasie Kryzysów na tym moście walczyli dwaj bogowie- [[Cyric]] oraz [[Bhaal]]. Pojedynek zwyciężył [[Cyric]], a martwe ciało [[Bhaal]]a spadło do rzeki. Jego rozkładające się na dnie szczątki spowodowały katastrofę ekologiczną, którą od setek lat próbowali naprawić druidzi i klerycy [[Lathander]]a. Wraz ze śmiercią [[Khalax Trwający]] i odzyskaniem głowy avatara boga, udało się oczyścić rzekę. 
+
+Obecnie jest to szlak handlowy na granicy z Cormyrem. 

@@ -1,1 +1,1 @@
-[[Kampania Pierwsza/Elturgard/Kult Spętanego/Nomac|Nomac]]
+[[Kampania Pierwsza/Elturgard/Kult Spętanego/Postacie/Nomac|Nomac]]

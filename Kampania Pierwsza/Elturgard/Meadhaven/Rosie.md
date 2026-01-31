@@ -1,0 +1,1 @@
+Gnomka. Właścicielka i barmanka karczmy "Pod Pijanym Trutniem".

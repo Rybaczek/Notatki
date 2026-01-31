@@ -1,0 +1,1 @@
+Arcydiabeł Stygii. Reprezentuje grzech- sloth. 

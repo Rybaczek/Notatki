@@ -1,0 +1,1 @@
+Człowiek. Właścicielka i mistrzyni kuźni, która ma pieczęć Gildii Runicznej. 

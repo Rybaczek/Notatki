@@ -1,1 +1,1 @@
-Elf. Poprzedni Arcykapłan Sylvana. Zasiadał w Radzie Elturel. Zginął z rąk Taimy. 
+Elf. Poprzedni Arcykapłan [[Sylvan]]a. Zasiadał w Radzie Elturel. Zginął z rąk [[Taima]]. 

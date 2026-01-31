@@ -1,0 +1,1 @@
+Ludzka kobieta, paladynka Helma. Jedna z ochotników, którzy wyruszyli na ekspedycję na bagna. Wyciągnęliśmy ją z kokonu pająka. Przeżyła. 

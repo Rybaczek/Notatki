@@ -1,0 +1,1 @@
+Earth Genasi. Ochroniarz banku i pracownik *Hellcenaries*. 

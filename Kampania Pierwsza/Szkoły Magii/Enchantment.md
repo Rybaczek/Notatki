@@ -1,0 +1,1 @@
+Spells within the School of Enchantment are designed to manipulate the mental state of the target.

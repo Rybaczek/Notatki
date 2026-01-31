@@ -1,0 +1,5 @@
+Były członek Tarcz Helma. Były egzekutor i "ulubieniec" [[Kampania Pierwsza/Elturgard/Elturel/Zakon Tarcz Helma/Lady Seraphina Dawnblade|Lady Seraphina Dawnblade]]. Były partner "zmarłego" [[Kortan Srebrny]]. Przed "śmiercią" pokłócili się (mordowanie tieflingów, często niewinnych), a dragonborn z nim zerwał. 
+
+Wraz z kilkoma innymi paladynami Helma wszczął bunt, który miał na celu obalenie i zabicie [[Kampania Pierwsza/Elturgard/Elturel/Zakon Tarcz Helma/Lady Seraphina Dawnblade|Lady Seraphina Dawnblade]]. Nie udało im się (po letalnych obrażeniach głowy zadanych młotem, kobieta wstała jak gdyby nigdy nic), a [[Kortan Srebrny]] został zabity swoją własną bronią przez [[Kampania Pierwsza/Elturgard/Elturel/Zakon Tarcz Helma/Lady Seraphina Dawnblade|Lady Seraphina Dawnblade]]. 
+
+Obecnie dowódca Żarzących Rękojeści Helma w Boareskyr Bridge, zastępca [[Lionel Valorson]] i nasz towarzysz podróży. 

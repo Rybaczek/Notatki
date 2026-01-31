@@ -1,0 +1,1 @@
+Żółty tiefling. Pracownik banku i *Hellcenaries*. 

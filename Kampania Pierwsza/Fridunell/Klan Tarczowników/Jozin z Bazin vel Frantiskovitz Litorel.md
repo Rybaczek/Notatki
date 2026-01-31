@@ -1,0 +1,1 @@
+Najebany klaun /  Chodząca Porażka

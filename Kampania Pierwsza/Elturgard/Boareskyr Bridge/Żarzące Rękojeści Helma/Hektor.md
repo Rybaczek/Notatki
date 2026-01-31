@@ -1,0 +1,1 @@
+Ludzki paladyn Helma. Jeden z ochotników, którzy wyruszyli na ekspedycję na bagna. Został zniewolony przez [[Khalax Trwający]], który kazał mu raz za razem polewać głowę i ciało kwasem. Przeżył i wrócił do garnizonu. 

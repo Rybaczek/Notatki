@@ -1,1 +1,0 @@
-Albo po prostu Zor. 

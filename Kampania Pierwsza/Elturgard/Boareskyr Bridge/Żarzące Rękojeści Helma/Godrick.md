@@ -1,0 +1,1 @@
+Pół elf. Młodzik paladynów Helma. 

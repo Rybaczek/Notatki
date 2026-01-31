@@ -1,0 +1,1 @@
+Klerycy Żałobników Helma zażywają miksturę z kory drzewa susurowego, który ma właściwości antymagiczne, powodujące po zażyciu niezdolność do mówienia. 

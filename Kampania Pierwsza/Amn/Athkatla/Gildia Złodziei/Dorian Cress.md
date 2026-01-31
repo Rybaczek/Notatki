@@ -1,0 +1,1 @@
+Przełożony Amaris. Pseudonim "Czapa". Wisi Amaris pieniądze (zaległe wypłaty). 
