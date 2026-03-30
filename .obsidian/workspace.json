@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5502884821223588",
+        "id": "19aeab60d12b0b92",
         "type": "tabs",
         "children": [
           {
-            "id": "97a9a9169edecb73",
+            "id": "edcedd20b0ba155a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Khalessi.md",
+                "file": "Kampania Pierwsza/Akolici Bel'vorana/Chai.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Khalessi"
+              "title": "Chai"
             }
           }
         ]
@@ -44,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Przeglądarka plików"
             }
           },
           {
@@ -184,45 +184,45 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
+      "switcher:Otwórz okno szybkiego wyboru": false,
+      "graph:Otwórz podgląd grafu": false,
+      "canvas:Stwórz nową tablicę": false,
+      "daily-notes:Otwórz dzisiejszy dziennik": false,
+      "templates:Wstaw szablon": false,
+      "command-palette:Otwórz listę poleceń": false,
+      "bases:Stwórz nową bazę danych": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97a9a9169edecb73",
+  "active": "edcedd20b0ba155a",
   "lastOpenFiles": [
-    "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Nefarion.md",
-    "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Khalessi.md",
-    "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Xerestraza.md",
-    "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Sarolior.md",
-    "Kampania Pierwsza/Bogowie/Bogowie Natury/Terra.md",
-    "Kampania Pierwsza/Elturgard/Elturel/Rada Elturel/Lady Liadrin.md",
-    "Kampania Pierwsza/Elturgard/Elturel/Rada Elturel/Lady Seraphina Dawnblade.md",
-    "Kampania Pierwsza/Elturgard/Elturel/Rada Elturel/Tyrion Fordring.md",
-    "Kampania Pierwsza/Elturgard/Elturel/Rada Elturel/Zelona Hogwood.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Bur Idrisbrom.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Carmilla.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Chai.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Amir Hasan al-Akbar.md",
+    "Kampania Pierwsza/Wilcza Zamieć/Bel'voran.md",
     "Kampania Pierwsza/Akolici Bel'vorana/Chata/Plan Budynku.md",
+    "Kampania Pierwsza/Pliki/chata bela 2.png",
+    "Kampania Pierwsza/Wilcza Zamieć/Wybawcy Świata/Uther Lightbringer.md",
+    "Kampania Pierwsza/Wilcza Zamieć/Wybawcy Świata/Morgana.md",
+    "Kampania Pierwsza/Elturgard/Kult Spętanego/Postacie/Idris.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Elara.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Idris Wszechłowca.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Morgana.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Moros.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Idunn Terradottir.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Rodtrum Banewhip.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Navia.md",
     "Kampania Pierwsza/Akolici Bel'vorana/Nakai the Wanderer.md",
-    "Kampania Pierwsza/Stara Magia.md",
-    "Kampania Pierwsza/Primordiale/Gor-rok.md",
-    "Kampania Pierwsza/Untitled",
-    "Kampania Pierwsza/Maztica/Teruś.md",
-    "Kampania Pierwsza/Bogowie/Bogowie Natury/God's of Fury/Malar.md",
-    "Kampania Pierwsza/Maztica/Malar.md",
-    "Kampania Pierwsza/Primordiale/Dendar.md",
-    "Kampania Pierwsza/Historia/Dawn War.md",
-    "Kampania Pierwsza/Historia/Czas Kryzysów.md",
-    "Kampania Pierwsza/Historia/Szaleństwo Karsusa.md",
+    "Kampania Pierwsza/Akolici Bel'vorana/Fenrir.md",
     "Kampania Pierwsza/Anauroch/Historia.md",
+    "Kampania Pierwsza/Anauroch/Phelajarma.md",
     "Kampania Pierwsza/Inni/Karsus.md",
-    "Kampania Pierwsza/Netheril/Latające miasta/Phylornel/Historia.md",
-    "Kampania Pierwsza/Netheril/Latające miasta/Phylornel/Aquestia.md",
-    "Kampania Pierwsza/Bogowie/Krasnoludzcy Bogowie/Henselt.md",
-    "Kampania Pierwsza/Elturgard/Deerpoint/Nekromanta Retconnius.md",
+    "Kampania Pierwsza/Astral Sea/Kryształowy Pałac/Xerestraza.md",
+    "Kampania Pierwsza/Elturgard/Kult Spętanego/Postacie/Nomac.md",
+    "Kampania Pierwsza/Przepowiednia.md",
+    "Kampania Pierwsza/Elturgard/Kult Spętanego/Piosenka Scollo.md",
+    "Kampania Pierwsza/Untitled",
     "Kampania Pierwsza/Pliki/Pasted image 20260129021235.png",
     "Kampania Pierwsza/Pliki/Pasted image 20260129011614.png",
     "Kampania Pierwsza/Wilcza Zamieć/Wybawcy Świata",
@@ -241,7 +241,6 @@
     "Pasted image 20260127210311.png",
     "Pasted image 20260127210226.png",
     "Kampania Pierwsza/Pliki/Pasted image 20260126012319.png",
-    "Kampania Pierwsza/Pliki/Pasted image 20260126011027.png",
-    "Kampania Pierwsza/Pliki/Pasted image 20260126003911.png"
+    "Kampania Pierwsza/Pliki/Pasted image 20260126011027.png"
   ]
 }

@@ -1,0 +1,1 @@
+Mały goblin, barbarzyńca. Brat [[Ob]]a i przyszywany brat [[Linz]]. Mieszkają razem w drewnianym domku w dziupli enta [[Fuorn]]a. Znalazł ich [[Pheszeltan]] gdy byli bardzo mali. 
